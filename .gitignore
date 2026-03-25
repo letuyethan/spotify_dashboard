@@ -1,0 +1,22 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+
+# Spotify token cache
+.cache
+.cache-*
+
+# Output data
+output/*.csv
+output/*.twb
+
+# IDE
+.vscode/
+.idea/
